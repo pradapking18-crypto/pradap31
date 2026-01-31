@@ -39,7 +39,7 @@ const Contact: React.FC = () => {
                 <div>
                   <p className="text-xs text-gray-500 uppercase tracking-widest font-bold mb-1">Our Location</p>
                   <p className="text-lg font-bold text-gray-900 leading-relaxed">
-                    Pradap Tailoring, Puducherry – 605003, India
+                    14 Captain Marius Xavier Street, Puducherry 605001, India
                   </p>
                 </div>
               </div>
@@ -50,7 +50,7 @@ const Contact: React.FC = () => {
                 </div>
                 <div>
                   <p className="text-xs text-gray-500 uppercase tracking-widest font-bold mb-1">Email Address</p>
-                  <p className="text-lg font-bold text-gray-900">contact@pradaptailoring.com</p>
+                  <p className="text-lg font-bold text-gray-900">babubabupdy@gmail.com</p>
                 </div>
               </div>
             </div>
@@ -59,7 +59,7 @@ const Contact: React.FC = () => {
               <h5 className="font-serif font-bold text-xl mb-4">Store Hours</h5>
               <div className="flex justify-between text-gray-600 border-b border-gray-200 py-2">
                 <span>Mon - Sat</span>
-                <span>9:00 AM - 8:30 PM</span>
+                <span>10:30 AM - 10:00 PM</span>
               </div>
               <div className="flex justify-between text-gray-600 py-2">
                 <span>Sunday</span>
